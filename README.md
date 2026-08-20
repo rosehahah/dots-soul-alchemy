@@ -2,6 +2,12 @@
 
 一个基于 Dots API 的多灵魂聊天实验。用户可以在多个“灵魂”之间切换，投喂文本或素材链接，让角色的语气、关系状态和回复风格持续变化。
 
+## 在线体验
+
+👉 直接访问：[https://dots-soul-alchemy-ready-o0vzfhyjp-roses-projects-30f49b09.vercel.app/](https://dots-soul-alchemy-ready-o0vzfhyjp-roses-projects-30f49b09.vercel.app/)
+
+![Dots 灵魂炼金炉界面截图](./docs/screenshot.png)
+
 当前仓库同时支持两种运行路径：
 
 - 本地开发：`vinext + Cloudflare Vite plugin`
