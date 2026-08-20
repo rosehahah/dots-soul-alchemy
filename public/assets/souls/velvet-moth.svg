@@ -1,0 +1,19 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="160" fill="#FFF3F7"/>
+  <circle cx="320" cy="320" r="208" fill="url(#mothGlow)"/>
+  <path d="M320 188C273 205 218 252 198 331C222 314 260 304 293 312C268 350 261 398 276 451C292 424 308 408 320 401C332 408 348 424 364 451C379 398 372 350 347 312C380 304 418 314 442 331C422 252 367 205 320 188Z" fill="url(#mothWing)"/>
+  <path d="M320 216C301 245 291 273 291 332C291 382 302 414 320 444C338 414 349 382 349 332C349 273 339 245 320 216Z" fill="#FFF9FC" fill-opacity="0.86"/>
+  <ellipse cx="320" cy="512" rx="132" ry="24" fill="#E7A4C0" fill-opacity="0.34"/>
+  <defs>
+    <radialGradient id="mothGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 316) rotate(90) scale(230)">
+      <stop stop-color="#FFF8FB"/>
+      <stop offset="0.4" stop-color="#FFD8E7"/>
+      <stop offset="1" stop-color="#FFF3F7"/>
+    </radialGradient>
+    <linearGradient id="mothWing" x1="209" y1="205" x2="429" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F08AB1"/>
+      <stop offset="0.52" stop-color="#D56189"/>
+      <stop offset="1" stop-color="#FFD6E4"/>
+    </linearGradient>
+  </defs>
+</svg>

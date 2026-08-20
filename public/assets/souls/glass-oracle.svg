@@ -1,0 +1,20 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="160" fill="#EFFAFF"/>
+  <circle cx="320" cy="320" r="210" fill="url(#glassGlow)"/>
+  <path d="M320 148L406 236L382 396L320 492L258 396L234 236L320 148Z" fill="url(#glassShard)"/>
+  <path d="M320 198L366 250L352 377L320 435L288 377L274 250L320 198Z" fill="#F8FEFF" fill-opacity="0.84"/>
+  <path d="M320 148V492" stroke="#A5D9EB" stroke-width="10" stroke-linecap="round" stroke-opacity="0.54"/>
+  <ellipse cx="320" cy="514" rx="120" ry="22" fill="#B3DDEB" fill-opacity="0.3"/>
+  <defs>
+    <radialGradient id="glassGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 312) rotate(90) scale(230)">
+      <stop stop-color="#F8FEFF"/>
+      <stop offset="0.42" stop-color="#D8F0F7"/>
+      <stop offset="1" stop-color="#EFFAFF"/>
+    </radialGradient>
+    <linearGradient id="glassShard" x1="242" y1="160" x2="395" y2="479" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CC7DF"/>
+      <stop offset="0.52" stop-color="#4E9FC0"/>
+      <stop offset="1" stop-color="#D2EFF8"/>
+    </linearGradient>
+  </defs>
+</svg>

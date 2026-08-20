@@ -1,0 +1,20 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="160" fill="#F3F5FF"/>
+  <circle cx="320" cy="320" r="210" fill="url(#cometGlow)"/>
+  <path d="M213 394C256 360 292 328 320 220C348 328 384 360 427 394C391 395 365 407 343 431C336 392 328 372 320 359C312 372 304 392 297 431C275 407 249 395 213 394Z" fill="url(#cometBody)"/>
+  <path d="M239 305C257 279 283 251 320 213C357 251 383 279 401 305C373 303 347 311 320 331C293 311 267 303 239 305Z" fill="#EEF1FF" fill-opacity="0.86"/>
+  <circle cx="320" cy="214" r="24" fill="#8891FF" fill-opacity="0.9"/>
+  <ellipse cx="320" cy="514" rx="136" ry="23" fill="#BBC1FF" fill-opacity="0.3"/>
+  <defs>
+    <radialGradient id="cometGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 315) rotate(90) scale(232)">
+      <stop stop-color="#F9FAFF"/>
+      <stop offset="0.4" stop-color="#DDE0FF"/>
+      <stop offset="1" stop-color="#F3F5FF"/>
+    </radialGradient>
+    <linearGradient id="cometBody" x1="223" y1="230" x2="427" y2="451" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8D95FF"/>
+      <stop offset="0.5" stop-color="#6672F5"/>
+      <stop offset="1" stop-color="#D7DBFF"/>
+    </linearGradient>
+  </defs>
+</svg>

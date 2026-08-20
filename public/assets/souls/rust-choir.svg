@@ -1,0 +1,20 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="160" fill="#FFF6EF"/>
+  <circle cx="320" cy="320" r="210" fill="url(#rustGlow)"/>
+  <path d="M188 342C207 255 270 198 320 178C370 198 433 255 452 342C414 319 378 318 347 331C360 375 355 419 334 463C333 431 328 406 320 388C312 406 307 431 306 463C285 419 280 375 293 331C262 318 226 319 188 342Z" fill="url(#rustBody)"/>
+  <circle cx="320" cy="324" r="52" fill="#FFF7F1" fill-opacity="0.84"/>
+  <circle cx="320" cy="324" r="20" fill="#D56B2B" fill-opacity="0.9"/>
+  <ellipse cx="320" cy="514" rx="138" ry="25" fill="#E8B98F" fill-opacity="0.3"/>
+  <defs>
+    <radialGradient id="rustGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 318) rotate(90) scale(228)">
+      <stop stop-color="#FFF8F2"/>
+      <stop offset="0.42" stop-color="#FFE0C7"/>
+      <stop offset="1" stop-color="#FFF6EF"/>
+    </radialGradient>
+    <linearGradient id="rustBody" x1="207" y1="189" x2="439" y2="473" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E08A3F"/>
+      <stop offset="0.5" stop-color="#C85B24"/>
+      <stop offset="1" stop-color="#FFD0A7"/>
+    </linearGradient>
+  </defs>
+</svg>
