@@ -60,44 +60,6 @@ npm run build:vercel
 npm run preview:vercel
 ```
 
-## Vercel 部署
-
-这个项目已经准备成可直接导入 Vercel 的结构。根据 2026 年 8 月 20 日我核对的官方文档，vinext 走 Nitro 部署到 Vercel 时，Nitro 的 `vercel` preset 会自动适配 Vercel 平台，并生成 Vercel 可直接消费的 `.vercel/output`。来源：
-
-- [vinext deployment docs](https://github.com/cloudflare/vinext)
-- [Nitro Vercel docs](https://nitro.build/deploy/providers/vercel)
-- [Vercel build configuration docs](https://vercel.com/docs/project-configuration/vercel-json)
-
-部署步骤：
-
-1. 把仓库推到 GitHub。
-2. 在 Vercel 导入这个 GitHub 仓库。
-3. 保持仓库根目录为 Root Directory。
-4. 在 Vercel 环境变量中添加：
-   - `DOTS_API_KEY`
-   - `DOTS_API_BASE_URL`
-5. 触发部署。
-
-仓库内已经提供 `vercel.json`，会固定：
-
-- `buildCommand`: `npm run build:vercel`
-
-## 重要说明
-
-- 当前线上默认使用浏览器本地存档，不依赖 Cloudflare D1。
-- `/api/conversations` 在当前部署目标下会返回 `401`，前端会自动回退到 localStorage。
-- 如果后续要恢复“服务端持久化会话”，建议单独接入 Vercel KV / Postgres / Supabase，而不是继续绑定 Cloudflare D1。
-
-## GitHub 开源发布
-
-建议公开仓库前确认：
-
-- `.env.local` 没有被提交
-- 真实 `DOTS_API_KEY` 没有写进源码
-- `node_modules`、`.next`、`.output`、`.wrangler` 没有被提交
-
-这个仓库适合直接作为开源项目发布，`private: true` 只会阻止误发 npm，不影响 GitHub 公开。
-
 ## 常用命令
 
 - `npm run dev`：本地开发
